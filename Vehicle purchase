@@ -1,0 +1,31 @@
+include <stdio.h>
+
+int main() {
+    char name[20], car[20];
+    int price, qty, total;
+
+    printf("Enter Customer Name: ");
+    scanf("%s", name);
+
+    printf("Enter Car Model: ");
+    scanf("%s", car);
+
+    printf("Enter Car Price: ");
+    scanf("%d", &price);
+
+    printf("Enter Quantity: ");
+    scanf("%d", &qty);
+
+    total = price * qty;
+
+    printf("\n----- CAR PURCHASE INVOICE -----\n");
+    printf("Customer Name : %s\n", name);
+    printf("Car Model     : %s\n", car);
+    printf("Price         : %d\n", price);
+    printf("Quantity      : %d\n", qty);
+    printf("Total Amount  : %d\n", total);
+    printf("--------------------------------\n");
+    printf("Purchase Successful!\n");
+
+    return 0;
+}
